@@ -1,6 +1,6 @@
 
 # Meeting Agenda
-# Date/Location: 12/09/2019 at 12:30pm in AMDC 402
+## Date/Location: 12/09/2019 at 12:30pm in AMDC 402
 
 ## Information Updates/Reminders
 ## ====================
