@@ -33,3 +33,11 @@ _Created by Hayden_
 _Created by Sai Ki_  
 * Trello board to be created  
 _Created by Benin_  
+
+## Topics Discussed 
+
+* Platform to use  
+_i.e. Wordpress_  
+* Delegation of Vision Document  
+* Features required  
+* Timeline planning  
