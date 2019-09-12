@@ -14,8 +14,12 @@ _Helping students with their studies_
    
 * Team Composition  
 • Product Owner x1  
+_Benin Biju Mathew_  
 • Team Lead x1  
-• Team Members x2  
+_Hayden Evans_  
+• Team Members x2 
+_Sai Ki Tan_  
+_Jahanzaib_
 
 ## General Items
 
