@@ -10,7 +10,8 @@
 
 * Choosing a project idea  
 • Reference the open project document for ideas  
-_Helping students with their studies_  
+_Helping students with their studies_ 
+   
 * Team Composition  
 • Product Owner x1  
 • Team Lead x1  
