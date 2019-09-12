@@ -8,16 +8,18 @@
 
 ## Decisions Needed
 
-* • Choosing a project idea
-Reference the open project document for ideas
-* • Team Composition
-Product Owner x1, Team Lead x1, Team Members x2
+* Choosing a project idea  
+• Reference the open project document for ideas  
+* Team Composition  
+• Product Owner x1  
+• Team Lead x1  
+• Team Members x2  
 
 ## General Items
 
-• Vision board to be completed
-• Vision document to be completed
-• Github repository to be created
-• Slack channel to be created
-• Trello board to be created
+* Vision board to be completed  
+* Vision document to be completed  
+* Github repository to be created  
+* Slack channel to be created  
+* Trello board to be created  
 
