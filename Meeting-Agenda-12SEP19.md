@@ -17,7 +17,7 @@ o	Team Members x2
 
 ## General Items
 
-•	### Vision board to be completed
+####• Vision board to be completed
 ### •	Vision document to be completed
 ### •	Github repository to be created
 ### •	Slack channel to be created
