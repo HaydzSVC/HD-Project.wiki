@@ -26,7 +26,7 @@ _Jahanzaib_
 * Vision board to be completed  
 _Created by group_    
 * Vision document to be completed  
-  
+_Sections allocated to different members_
 * Github repository to be created  
 _Created by Hayden_  
 * Slack channel to be created  
