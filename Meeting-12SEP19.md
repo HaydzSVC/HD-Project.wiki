@@ -17,15 +17,19 @@ _Helping students with their studies_
 _Benin Biju Mathew_  
 • Team Lead x1  
 _Hayden Evans_  
-• Team Members x2 
+• Team Members x2  
 _Sai Ki Tan_  
 _Jahanzaib_
 
 ## General Items
 
 * Vision board to be completed  
+_Created by group_    
 * Vision document to be completed  
+  
 * Github repository to be created  
+_Created by Hayden_  
 * Slack channel to be created  
+_Created by Sai Ki_  
 * Trello board to be created  
-
+_Created by Benin_  
