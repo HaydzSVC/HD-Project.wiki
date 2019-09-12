@@ -4,16 +4,14 @@
 
 ## Information Updates/Reminders
 
-• First submission due 13th of September
+* First submission due 13th of September
 
 ## Decisions Needed
 
-• Choosing a project idea
-o Reference the open project document for ideas
-• Team Composition
-o Product Owner x1
-o Team Lead x1
-o Team Members x2
+* • Choosing a project idea
+Reference the open project document for ideas
+* • Team Composition
+Product Owner x1, Team Lead x1, Team Members x2
 
 ## General Items
 
