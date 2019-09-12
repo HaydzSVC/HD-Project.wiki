@@ -4,7 +4,7 @@
 
 ## Information Updates/Reminders
 
-* First submission due 13th of September
+* Submission due 13th of September
 
 ## Decisions Needed
 
